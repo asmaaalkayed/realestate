@@ -1,0 +1,204 @@
+.products {
+  background: $mirage;
+  text-align: center;
+  font-family: "Cairo", sans-serif;
+
+  .all-products {
+    width: min(1200px, 92%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); // ✅ 4 جنب بعض
+    gap: 24px;
+    align-items: start;
+    position: relative;
+    padding-bottom: 60px;
+  }
+
+  .product {
+    position: relative;
+    border-radius: 26px;
+    padding-top: 70px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 40px;
+    transition: 0.35s ease;
+    overflow: visible;
+    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.5);
+    border-color: rgba($raw-sienna, 0.35);
+
+    &:hover {
+      transform: translateY(-10px);
+    }
+
+    .imges {
+      position: absolute;
+      top: -48px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 86%;
+      height: 160px;
+      border-radius: 24px;
+      overflow: hidden;
+      z-index: 2;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: 0.5s ease;
+      }
+    }
+
+    &:hover .imges img {
+      transform: scale(1.06);
+    }
+
+    .info {
+      position: relative;
+      z-index: 3;
+      padding: 22px 22px 26px;
+      text-align: left;
+
+      /* ✅ category فوق الصورة */
+      .category {
+        position: absolute;
+        top: 50px;
+        right: 18px;
+        z-index: 5;
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 700;
+        color: #fff;
+        background: rgba($raw-sienna, 0.18);
+        border: 1px solid rgba($raw-sienna, 0.35);
+        padding: 6px 14px;
+        border-radius: 999px;
+        box-shadow: 0 0 14px rgba($raw-sienna, 0.15);
+      }
+
+      h3 {
+        font-size: 16px;
+        font-weight: 800;
+        color: #fff;
+        margin: 6px 0 10px;
+        letter-spacing: 0.2px;
+        margin-top: 20px;
+      }
+
+      .location {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.75);
+        margin-bottom: 12px;
+
+        i {
+          color: $raw-sienna;
+          font-size: 13px;
+        }
+      }
+
+      hr {
+        border: none;
+        height: 1px;
+        background: rgba(255, 255, 255, 0.1);
+        margin: 14px 0 16px;
+      }
+
+      .prose {
+        ul {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+          display: flex;
+          justify-content: space-between;
+          gap: 10px;
+
+          li {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            min-width: 0;
+
+            span:first-child {
+              font-size: 11px;
+              color: rgba(255, 255, 255, 0.65);
+              font-weight: 600;
+            }
+
+            span:last-child {
+              font-size: 13px;
+              color: #fff;
+              font-weight: 800;
+              display: flex;
+              align-items: center;
+              gap: 6px;
+            }
+
+            i {
+              font-size: 14px;
+              color: $raw-sienna;
+              filter: drop-shadow(0 0 6px rgba($raw-sienna, 0.25));
+            }
+          }
+        }
+      }
+
+      .btn-details {
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+        padding: 10px 0;
+        background-color: $raw-sienna;
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+        border-radius: 6px;
+        text-align: center;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+
+        &:hover {
+          background-color: darken($raw-sienna, 10%);
+          transform: translateY(-2px);
+        }
+      }
+    }
+  }
+
+  /* ======================
+     responsive
+  ====================== */
+
+  @media (max-width: 900px) {
+    .all-products {
+      grid-template-columns: repeat(2, 1fr);
+      padding-top: 35px; // ✅ حتى مايلزق العنوان بالكرت لأن الكرت طالع لفوق
+    }
+
+    .product {
+      .imges {
+        height: 140px;
+        top: -40px;
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    .all-products {
+      grid-template-columns: 1fr;
+      padding-top: 35px; // ✅ الحل الأساسي للموبايل
+    }
+
+    .product {
+      .imges {
+        height: 130px;
+        top: -35px;
+      }
+    }
+  }
+}

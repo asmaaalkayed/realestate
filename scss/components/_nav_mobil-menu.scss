@@ -1,0 +1,104 @@
+aside {
+  width: 260px;
+  height: calc(100vh - 50px);   // يبدأ من تحت الناف
+  position: fixed;
+  top: 60px;                    // تحت الناف مباشرة
+  right: -260px;                // مغلقة بالبداية
+  z-index: 9999;
+
+  // نفس ستايل الناف الشفاف
+  background: rgba(0, 0, 0, 0.285);
+  backdrop-filter: blur(10px);
+
+  border-bottom-left-radius: 12px;
+  border-top-left-radius: 0px;
+
+  transition: right 0.35s ease;
+
+  .mobil-menu {
+    padding: 25px;
+
+    .logo {
+      width: 120px;
+      margin-bottom: 25px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        padding: 12px 5px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+        a {
+          text-decoration: none;
+          font-size: 18px;
+          font-weight: 600;
+          color: white;
+          transition: 0.3s;
+        }
+
+        &:hover {
+          background: rgba(255, 255, 255, 0.12);
+          border-radius: 6px;
+
+          a {
+            color: $raw-sienna;
+          }
+        }
+      }
+    }
+
+    form {
+      margin-top: 20px;
+
+      input {
+        width: 100%;
+        height: 35px;
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        padding-right: 10px;
+
+        &::placeholder {
+          color: #ddd;
+        }
+
+        &:focus {
+          outline: none;
+          background: rgba(255, 255, 255, 0.2);
+        }
+      }
+    }
+
+    .icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center; // هون صرت بنص
+    gap: 10px;
+
+    i {
+      font-size: 25px;
+      cursor: pointer;
+      color: white;
+      transition: 0.3s;
+      &:hover {
+        color: $raw-sienna;
+      }
+    }
+  }
+
+    .cat {
+      margin-top: 25px;
+      @include flexbox(start, center, row);
+      gap: 15px;
+
+      a .inner {
+        font-weight: 700;
+      }
+    }
+  }
+}

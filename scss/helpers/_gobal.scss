@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200..1000&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+ 
+  height: 2000px;
+}
+a {
+  text-decoration: none;
+}
+.section-title {
+  margin-top: 30px;
+  font-size: 42px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 55px;
+  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.7);
+  text-align: center;
+
+  &::before,
+  &::after {
+    content: "";
+    display: inline-block;
+    width: 60px;
+    height: 3px;
+    background-color: $raw-sienna;
+    vertical-align: middle;
+    margin: 0 20px;
+  }
+}
+
+/* =======================
+   Responsive (Mobile)
+======================= */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 32px;
+    margin-bottom: 35px;
+
+    &::before,
+    &::after {
+      width: 40px;
+      margin: 0 12px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 30px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+
+    &::before,
+    &::after {
+      width: 25px;
+      height: 2px;
+      margin: 0 8px;
+    }
+  }
+}
+
+
+

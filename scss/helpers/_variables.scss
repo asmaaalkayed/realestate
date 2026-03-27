@@ -1,0 +1,30 @@
+$raw-sienna: #d17344;
+$mule-fawn: #93442a;
+$mirage: #1a2536;
+$sidecar: #f2dbba;
+$espresso: #5d2b1b;
+$blue-bayoux: #596e85;
+$coral-tree: #a7796d;
+$tonys-pink: #e5ad8b;
+$hot-cinnamon: #e35317;
+
+
+$breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+);
+
+$container-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1320px
+);
+
+$btn-radius: 16px;
+$inner-radius: 14px;

@@ -1,0 +1,182 @@
+.footer {
+ background: rgba(0,0,0,0.15); // شفافية ناعمة
+  backdrop-filter: blur(4px);  
+  -webkit-backdrop-filter: blur(8px);
+
+  color: #ddd;
+  font-family: "Cairo", sans-serif;
+  border-top: 1px solid rgba(255,255,255,.08);
+
+  /* =========================
+     TOP
+  ========================= */
+  .footer-top {
+    padding: 60px 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+
+    .footer-brand {
+      h2 {
+        font-size: 26px;
+        font-weight: 900;
+        color: #fff;
+        margin-bottom: 6px;
+      }
+
+      span {
+        color: $raw-sienna;
+        font-size: 14px;
+      }
+    }
+
+    .footer-location {
+      background: rgba(255,255,255,.05);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      border: 1px solid rgba(255,255,255,.1);
+
+      i {
+        color: $raw-sienna;
+      }
+    }
+  }
+
+  /* =========================
+     MIDDLE
+  ========================= */
+  .footer-middle {
+    padding: 25px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .footer-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      padding: 0;
+
+      a {
+        text-decoration: none;
+        color: #bbb;
+        font-weight: 600;
+        transition: .3s;
+
+        &:hover {
+          color: $raw-sienna;
+        }
+      }
+    }
+
+    .footer-newsletter {
+      h4 {
+        font-size: 14px;
+        margin-bottom: 10px;
+        color: #fff;
+      }
+
+      form {
+        display: flex;
+        gap: 10px;
+
+        input {
+          padding: 12px;
+          width: 220px;
+          border-radius: 6px;
+          border: 1px solid rgba(255,255,255,.15);
+          background: transparent;
+          color: #fff;
+          outline: none;
+
+          &::placeholder {
+            color: #aaa;
+          }
+
+          &:focus {
+            border-color: $raw-sienna;
+          }
+        }
+
+        button {
+          background: $raw-sienna;
+          border: none;
+          color: white;
+          padding: 12px 18px;
+          border-radius: 6px;
+          font-weight: 700;
+          cursor: pointer;
+          transition: .3s;
+
+          &:hover {
+            background: darken($raw-sienna, 8%);
+          }
+        }
+      }
+    }
+  }
+
+  /* =========================
+     BOTTOM
+  ========================= */
+  .footer-bottom {
+    background: rgba(0, 0, 0, 0.4); // أغمق شوي ليبان الفصل
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255,255,255,.08);
+
+    .footer-bottom-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      font-size: 13px;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 20px;
+
+      a {
+        color: #bbb;
+        text-decoration: none;
+
+        &:hover {
+          color: $raw-sienna;
+        }
+      }
+    }
+
+    p {
+      color: #888;
+      margin: 0;
+    }
+  }
+
+  /* =========================
+     RESPONSIVE
+  ========================= */
+  @media (max-width: 900px) {
+    .footer-top,
+    .footer-middle,
+    .footer-bottom-content {
+      flex-direction: column;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .footer-middle form {
+      flex-direction: column;
+    }
+
+    .footer-links {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+}

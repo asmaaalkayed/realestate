@@ -1,0 +1,19 @@
+// 1️⃣ Helpers (الأساسيات)
+@import './helpers/variables';
+@import './helpers/mixins';
+@import './helpers/gobal'; // (خليها بعد المتغيرات والميكسينات)
+
+// 2️⃣ Layout
+@import './layout/header';
+@import './layout/footer';
+
+// 3️⃣ Components
+@import './components/buttons';
+@import './components/nav_mobil-menu';
+@import './components/product_card';
+
+// 4️⃣ Pages
+
+@import './pages/index';
+@import './pages/sigel-proudact';
+
